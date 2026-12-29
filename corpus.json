@@ -15,7 +15,7 @@
  "record_note": "Publisher: JDIH Kota Padang (Bagian Hukum Sekretariat Daerah Kota Padang).",
  "in_force_trailer": "In-force",
  "citation": {
-  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "file": "(?:.+/)?([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
   "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
  }
 }
