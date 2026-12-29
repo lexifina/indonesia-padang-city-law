@@ -1,0 +1,82 @@
+{
+"layout": "<kind>/<year>/<number>",
+"since": "2026-12-29",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
+"paths": {
+"perda-2005-011-ketertiban-umum-dan-ketentraman-masyarakat": "perda/2005/011-ketertiban-umum-dan-ketentraman-masyarakat",
+"perda-2007-010-penyertaan-modal-pemerintah-kota-padang-pada-pt-bank-pembangunan": "perda/2007/010-penyertaan-modal-pemerintah-kota-padang-pada-pt-bank-pembangunan",
+"perda-2008-015-pembentukan-organisasi-dan-tata-kerja-sekretariat-daerah-dan": "perda/2008/015-pembentukan-organisasi-dan-tata-kerja-sekretariat-daerah-dan",
+"perda-2008-016-pembentukan-organisasi-dan-tata-kerja-dinas-daerah-kota-padang": "perda/2008/016-pembentukan-organisasi-dan-tata-kerja-dinas-daerah-kota-padang",
+"perda-2008-019-pembentukan-organisasi-dan-tata-kerja-kecamatan-kota-padang": "perda/2008/019-pembentukan-organisasi-dan-tata-kerja-kecamatan-kota-padang",
+"perda-2008-020-pembentukan-organisasi-dan-tata-kerja-kelurahan-kota-padang": "perda/2008/020-pembentukan-organisasi-dan-tata-kerja-kelurahan-kota-padang",
+"perda-2008-022-pembentukan-organisasi-dan-tata-kerja-satuan-polisi-pamong-praja-kota": "perda/2008/022-pembentukan-organisasi-dan-tata-kerja-satuan-polisi-pamong-praja-kota",
+"perda-2011-001-bea-perolehan-hak-atas-tanah-dan-bangunan": "perda/2011/001-bea-perolehan-hak-atas-tanah-dan-bangunan",
+"perda-2011-002-pajak-air-tanah": "perda/2011/002-pajak-air-tanah",
+"perda-2011-003-pajak-restoran": "perda/2011/003-pajak-restoran",
+"perda-2011-005-penyelenggaraan-pendidikan": "perda/2011/005-penyelenggaraan-pendidikan",
+"perda-2011-007-pajak-bumi-dan-bangunan-perdesaan-dan-perkotaan": "perda/2011/007-pajak-bumi-dan-bangunan-perdesaan-dan-perkotaan",
+"perda-2011-008-pajak-daerah": "perda/2011/008-pajak-daerah",
+"perda-2011-009-penyertaan-modal-pemerintah-kota-padang-pada-perseroan-terbatas-pt": "perda/2011/009-penyertaan-modal-pemerintah-kota-padang-pada-perseroan-terbatas-pt",
+"perda-2011-014-pengelolaan-rumah-susun-sederhana-sewa": "perda/2011/014-pengelolaan-rumah-susun-sederhana-sewa",
+"perda-2011-015-izin-gangguan": "perda/2011/015-izin-gangguan",
+"perda-2011-018-keterbukaan-informasi-publik-dalam-penyelenggaraan-pemerintahan": "perda/2011/018-keterbukaan-informasi-publik-dalam-penyelenggaraan-pemerintahan",
+"perda-2012-007-perubahan-atas-peraturan-daerah-kota-padang-nomor-8-tahun-2011": "perda/2012/007-perubahan-atas-peraturan-daerah-kota-padang-nomor-8-tahun-2011",
+"perda-2012-008-pengawasan-pengendalian-dan-pelarangan-minuman-beralkohol": "perda/2012/008-pengawasan-pengendalian-dan-pelarangan-minuman-beralkohol",
+"perda-2012-009-tera-dan-atau-tera-ulang-alat-ukur-alat-takar-alat-timbang-dan": "perda/2012/009-tera-dan-atau-tera-ulang-alat-ukur-alat-takar-alat-timbang-dan",
+"perda-2012-018-pemberdayaan-dan-pelestarian-adat-budaya-dalam-hidup-bernagari-di": "perda/2012/018-pemberdayaan-dan-pelestarian-adat-budaya-dalam-hidup-bernagari-di",
+"perda-2012-019-tanggungjawab-sosial-dan-lingkungan-perusahaan": "perda/2012/019-tanggungjawab-sosial-dan-lingkungan-perusahaan",
+"perda-2012-020-pemberdayaan-usaha-mikro-kecil-dan-menengah": "perda/2012/020-pemberdayaan-usaha-mikro-kecil-dan-menengah",
+"perda-2012-021-pengelolaan-sampah": "perda/2012/021-pengelolaan-sampah",
+"perda-2012-023-pengelolaan-rumah-kos": "perda/2012/023-pengelolaan-rumah-kos",
+"perda-2013-004-lalu-lintas": "perda/2013/004-lalu-lintas",
+"perda-2014-002-pengembangan-peranan-perempuan-dalam-pembangunan-berbasiskan-kelurahan": "perda/2014/002-pengembangan-peranan-perempuan-dalam-pembangunan-berbasiskan-kelurahan",
+"perda-2014-003-penataan-dan-pemberdayaan-pedagang-kaki-lima": "perda/2014/003-penataan-dan-pemberdayaan-pedagang-kaki-lima",
+"perda-2014-009-pembentukan-organisasi-dan-tata-kerja-satuan-polisi-pamong-praja": "perda/2014/009-pembentukan-organisasi-dan-tata-kerja-satuan-polisi-pamong-praja",
+"perda-2015-001-tambahan-penyertaan-modal-pemerintah-kota-padang-pada-perseroan": "perda/2015/001-tambahan-penyertaan-modal-pemerintah-kota-padang-pada-perseroan",
+"perda-2015-002-bantuan-hukum-untuk-masyarakat-miskin-bab-i-ketentuan-umum": "perda/2015/002-bantuan-hukum-untuk-masyarakat-miskin-bab-i-ketentuan-umum",
+"perda-2015-007-bangunan-gedung": "perda/2015/007-bangunan-gedung",
+"perda-2015-008-perlindungan-dan-pengelolaan-lingkungan-hidup": "perda/2015/008-perlindungan-dan-pengelolaan-lingkungan-hidup",
+"perda-2017-005-hak-keuangan-dan-administratif-pimpinan-dan-anggota-dewan-perwakilan": "perda/2017/005-hak-keuangan-dan-administratif-pimpinan-dan-anggota-dewan-perwakilan",
+"perda-2017-007-penyertaan-modal-pemerintah-kota-padang-pada-perusahaan-umum-daerah": "perda/2017/007-penyertaan-modal-pemerintah-kota-padang-pada-perusahaan-umum-daerah",
+"perda-2017-010-pengelolaan-barang-milik-daerah": "perda/2017/010-pengelolaan-barang-milik-daerah"
+},
+"place": [
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-(\\d\\d)-(\\d\\d)-([0-9a-z-]+)",
+"\\1/\\2/\\3-\\4-\\5"
+],
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-([0-9][0-9a-z-]*)",
+"\\1/\\2/\\3"
+],
+[
+"([a-z][a-z-]*?)-(\\d[0-9a-z]*)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\1/\\3/\\2"
+],
+[
+"([a-z0-9-]+)-regulations?-(1[6-9]\\d\\d|20[0-2]\\d)",
+"regulation/\\2/\\1"
+],
+[
+"([a-z0-9-]+)-(act|law|code|ordinance|rules|statute|decree|order)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\2/\\3/\\1"
+],
+[
+"([a-z][a-z0-9-]+)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"act/\\2/\\1"
+],
+[
+"(constitu\\w*|konstitu\\w*|verfassung|grundgesetz|lei-organica|ustava|ustav)(-.*)?",
+"constitution/\\g<0>"
+],
+[
+"(cod|kodeks|kodeksi|kodik|kod|codice|code|kodex)[a-z]*-.+",
+"code/\\g<0>"
+],
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-([a-z][0-9a-z-]*)",
+"\\1/\\2/\\3"
+]
+],
+"unplaced": "hold"
+}
